@@ -1,0 +1,12 @@
+{
+  "crons": [
+    {
+      "path": "/api/cron/geofence-check",
+      "schedule": "0 * * * *"
+    },
+    {
+      "path": "/api/cron/location-cleanup",
+      "schedule": "0 3 * * *"
+    }
+  ]
+}
